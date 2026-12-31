@@ -1,0 +1,77 @@
+<div class="fr"><section class="cta-band">
+  <div class="wrap cta-inner">
+    <div><h2>Worried about your foundation? Ask for a contractor.</h2><p>Tell us what you are seeing at your home in Temecula, CA or a nearby community.</p></div>
+    <a class="btn btn-call btn-lg" href="tel:+15555555555">Call (555) 555-5555</a>
+  </div>
+</section>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-brand">Temecula Foundation Repair</p>
+      <p>Plain-English help with foundation problems in Temecula, CA and nearby communities.</p>
+      <p><strong>Phone:</strong> <a class="" href="tel:+15555555555">(555) 555-5555</a><br><strong>Email:</strong> <a href="mailto:info@example.com">info@example.com</a><br><strong>Hours:</strong> Mon–Sat 8:00am–6:00pm<br><strong>Address:</strong> ADDRESS TBD, Temecula, CA 92590</p>
+    </div>
+    <div><p class="footer-h">Services</p><ul><li><a href="/slab-foundation-repair">Slab Foundation Repair</a></li><li><a href="/raised-foundation-repair">Raised Foundation Repair</a></li><li><a href="/house-leveling">House Leveling</a></li><li><a href="/foundation-piers">Foundation Piers</a></li><li><a href="/foundation-crack-repair">Foundation Crack Repair</a></li><li><a href="/drainage-correction">Drainage Correction</a></li><li><a href="/foundation-inspection">Foundation Inspection</a></li><li><a href="/concrete-leveling">Concrete Leveling</a></li></ul></div>
+    <div><p class="footer-h">Areas Covered</p><ul><li><a href="/">Foundation Repair in Temecula</a></li><li><a href="/foundation-repair-murrieta-ca">Foundation Repair in Murrieta</a></li><li><a href="/foundation-repair-menifee-ca">Foundation Repair in Menifee</a></li><li><a href="/foundation-repair-wildomar-ca">Foundation Repair in Wildomar</a></li><li><a href="/foundation-repair-fallbrook-ca">Foundation Repair in Fallbrook</a></li></ul></div>
+    <div><p class="footer-h">About this site</p><ul><li><a href="/about">About This Site</a></li><li><a href="/foundation-tips">Blog</a></li><li><a href="/contact">Contact Us</a></li><li><a href="/foundation-repair-services">All Repair Types</a></li><li><a href="/areas-covered">All Areas Covered</a></li></ul></div>
+  </div>
+
+  <div class="wrap footer-map">
+    <div class="footer-map-text">
+      <h2 class="footer-h">Contact Temecula Foundation Repair</h2>
+      <address>
+        <strong>Temecula Foundation Repair</strong><br>
+        ADDRESS TBD<br>
+        Temecula, CA 92590<br>
+        <a class="" href="tel:+15555555555">(555) 555-5555</a>
+      </address>
+      <p>Website office only, not a shop or showroom.</p>
+      <p class="footer-map-links"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Temecula%2C+CA" target="_blank" rel="noopener">Get Directions</a> &middot; <a href="https://www.google.com/maps/search/?api=1&amp;query=Temecula%2C+CA" target="_blank" rel="noopener">View on Google Maps</a></p>
+    </div>
+    <div class="footer-map-frame">
+      <iframe src="https://www.google.com/maps?q=Temecula%2C+CA&amp;output=embed" title="Map of Temecula Foundation Repair at ADDRESS TBD, Temecula, CA 92590" width="600" height="300" style="border:0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    </div>
+  </div>
+  <div class="wrap footer-note"><p>This is a marketing website, not a contractor.</p></div>
+  <div class="wrap footer-bottom"><p>&copy; 2026 Temecula Foundation Repair. All rights reserved.</p><p class="footer-legal"><a href="/privacy-policy">Privacy Policy</a> &middot; <a href="/terms-and-conditions">Terms &amp; Conditions</a> &middot; <a href="/cookie-policy">Cookie Policy</a> &middot; <a href="/disclaimer">Disclaimer</a></p></div>
+</footer>
+<a class="mobile-call" href="tel:+15555555555" aria-label="Call (555) 555-5555">&#9742; Call Now: (555) 555-5555</a>
+</div>
+<script>
+
+(function () {
+  var btn = document.querySelector('.fr .nav-toggle'), nav = document.getElementById('main-nav');
+  if (btn) btn.onclick = function () {
+    var open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.textContent = open ? 'Close' : 'Menu';
+  };
+  // The form key lives here only, so connecting the form means replacing the footer, not every page.
+  // With no key nothing is sent, and the form says so.
+  var KEY = '1a9dd86a-c6ec-466e-93d8-83e3150b7d9e';
+  document.querySelectorAll('.fr form.quote-form').forEach(function (f) {
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var b = f.querySelector('button[type=submit]'), n = f.querySelector('.form-status');
+      if (!n) { n = document.createElement('p'); n.className = 'form-status'; n.setAttribute('role', 'status'); b.after(n); }
+      n.hidden = false; n.classList.add('show');
+      if (!KEY) { n.textContent = 'This form is not connected yet, so nothing was sent. Please call.'; return; }
+      var d = new FormData(f);
+      d.append('access_key', KEY); d.append('subject', 'New request - Temecula Foundation Repair'); d.append('from_name', 'Temecula Foundation Repair Website');
+      b.disabled = true; n.textContent = 'Sending...';
+      fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { Accept: 'application/json' }, body: d })
+        .then(function (r) { return r.json(); })
+        .then(function (r) { if (!r.success) throw new Error(r.message); f.reset(); n.textContent = 'Thanks! We got your request.'; })
+        .catch(function () { n.textContent = 'Sorry, that did not send. Please call instead.'; })
+        .then(function () { b.disabled = false; });
+    });
+  });
+  // The editor preview serves pages under /site/ID. A published site is not affected.
+  var m = location.pathname.match(/^.(site|preview).[^/]+/);
+  if (m) document.querySelectorAll('.fr a[href^="/"]').forEach(function (a) {
+    if (a.getAttribute('href').indexOf(m[0]) === 0) return;
+    a.setAttribute('href', m[0] + a.getAttribute('href') + location.search);
+  });
+})();
+
+</script>
